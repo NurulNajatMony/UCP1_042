@@ -1,0 +1,89 @@
+* { font-family: 'Poppins', sans-serif; box-sizing: border-box; }
+
+body { 
+    margin: 0; 
+    background: #020205; 
+    color: white; 
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column;
+    align-items: center; 
+    overflow-y: auto; 
+}
+
+/* Animasi Bintang */
+.stars {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+    animation: moveUp 40s linear infinite; z-index: -1;
+}
+@keyframes moveUp { from {background-position:0 0;} to {background-position:0 -1000px;} }
+
+/* --- PERBAIKAN UKURAN DI SINI --- */
+.main-wrapper { 
+    width: 100%; 
+    max-width: 900px; /* Membatasi lebar agar tidak terlalu lebar di layar laptop */
+    padding: 20px; 
+    text-align: center; 
+}
+
+.hero h1 { 
+    font-size: 2.5rem; /* Ukuran font diperkecil dari sebelumnya */
+    letter-spacing: 6px; 
+    margin-bottom: 10px;
+    background: linear-gradient(to right, #00d2ff, #92fe9d);
+    -webkit-background-clip: text; 
+    background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+/* Navigasi Kecil */
+.nav-container { margin-bottom: 20px; display: flex; gap: 10px; justify-content: center; }
+.nav-link { 
+    text-decoration: none; color: #00d2ff; font-size: 0.85rem;
+    padding: 6px 15px; border: 1px solid #00d2ff; border-radius: 20px;
+}
+
+/* Card yang Lebih Rapi */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 25px; 
+    border-radius: 20px; 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Tabel Lebih Compact */
+table { width: 100%; font-size: 0.9rem; }
+th, td { padding: 10px; text-align: left; }
+
+/* Media (Foto & Video) supaya tidak raksasa */
+.media-item { 
+    width: 100%; 
+    max-width: 400px; /* Membatasi lebar foto */
+    height: auto;
+    border-radius: 12px;
+}
+
+video {
+    width: 100%;
+    max-width: 500px; /* Membatasi lebar video */
+    border-radius: 12px;
+}
+
+/* Form Input */
+input, select, textarea {
+    width: 100%; max-width: 400px; /* Input tidak terlalu panjang */
+    padding: 10px; margin: 8px 0;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px; color: white;
+}
+
+.btn-glow {
+    background: #00d2ff; border: none; padding: 10px 20px; 
+    border-radius: 8px; cursor: pointer; font-weight: bold;
+    max-width: 200px; /* Tombol tidak memenuhi layar */
+}
